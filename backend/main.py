@@ -539,7 +539,6 @@ class SPAStaticFiles(StaticFiles):
                 raise
             return await super().get_response("index.html", scope)
 
-
-frontend_dist = Path(__file__).resolve().parent.parent / "frontend" / "dist"
+frontend_dist = Path(__file__).resolve().parent.parent / "dist"
 if frontend_dist.is_dir() and (frontend_dist / "index.html").is_file():
     app.mount("/", SPAStaticFiles(directory=frontend_dist, html=True), name="frontend")
