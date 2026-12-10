@@ -2,9 +2,6 @@
   "name": "zarkhez-ai",
   "private": true,
   "version": "1.0.0",
-  "workspaces": [
-    "frontend"
-  ],
  "scripts": {
   "dev": "vite",
   "build": "vite build",
